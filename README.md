@@ -71,7 +71,7 @@ Um aplicativo web moderno em **React** para buscar e visualizar informações de
 - npm install
 
 3. Crie um arquivo .env na raiz do projeto e adicione sua chave da TMDB: 
-- VITE_TMDB_API_KEY=YOUR_TMDB_API_KEY
+- VITE_TMDB_API_KEY= **********
 
 4. Inicie a aplicação: 
 - npm run dev
